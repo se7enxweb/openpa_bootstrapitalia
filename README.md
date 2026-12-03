@@ -39,3 +39,4 @@ Grazie a questa licenza, qualsiasi utente gode delle quattro libertà fondamenta
 ## Documentazione tecnica
 *(La documentazione tecnica è in corso di pubblicazione)*
 
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

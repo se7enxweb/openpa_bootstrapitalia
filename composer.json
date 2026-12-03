@@ -1,7 +1,7 @@
 {
     "name": "opencontent/openpa_bootstrapitalia-ls",
-    "description": "Opencontent OpenPA Bootstrap Italia",
-    "type": "ezpublish-legacy-extension",
+    "description": "Opencontent OpenPA Bootstrap Italia Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "authors": [        
         {
             "name": "OpenContent",
@@ -16,6 +16,7 @@
         "opencontent/openpa-ls": "*"        
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "openpa_bootstrapitalia"
     }
 }
